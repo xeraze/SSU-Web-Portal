@@ -1,9 +1,5 @@
 # Security Policy
 
-## About this repository
-
-Web portal of the Security Service for the Odesa, Ukraine Roblox roleplay project (HTML).
-
 ## Supported Versions
 
 Only the latest code on the default branch receives security fixes. Older versions, forks and archived copies are provided as-is.
